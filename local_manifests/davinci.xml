@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="device/xiaomi/davinci"
+           name="flinchiks6/twrp_device_xiaomi_davinci"
+           remote="github"
+           revision="aera-16.0" />
+</manifest>
